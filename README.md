@@ -1,6 +1,6 @@
 # Complete Negative Resolution of Question 38 (`q:hopf`) on Evolution Algebras
 
-[![Lean 4](https://img.shields.io/badge/Lean%204-v4.36.0-blue)](https://lean-lang.org/) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE) [![unsolved-science](https://img.shields.io/badge/unsolved--science-FORM--20857-purple)](https://github.com/Okidoki9903/unsolved-science)
+[![Lean 4](https://img.shields.io/badge/Lean%204-v4.36.0-blue)](https://lean-lang.org/) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE) [![unsolved-science PR #5009](https://img.shields.io/badge/unsolved--science-PR%20%235009-purple)](https://github.com/Okidoki9903/unsolved-science/pull/5009)
 
 This directory contains a complete, machine-verified negative resolution of **both** parts of **Question 38 (`q:hopf`)** from:
 
