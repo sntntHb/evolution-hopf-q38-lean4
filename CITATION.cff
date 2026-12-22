@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software or formalization, please cite it as below."
+title: "Formal Negative Resolution of Question 38 (arXiv:2610.22248): Tight p-Algebras, Hopf Algebras, and Commutative Representations of Evolution Algebras"
+authors:
+  - family-names: Takeyama
+    given-names: Keito
+repository-code: "https://github.com/sntntHb/evolution-hopf-q38-lean4"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-23"
+doi: "10.5281/zenodo.25542737"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25542737"
+    description: "Zenodo archive for v1.0.0"
+  - type: doi
+    value: "10.5281/zenodo.25542736"
+    description: "Zenodo concept DOI (all versions)"

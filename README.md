@@ -1,6 +1,6 @@
 # Complete Negative Resolution of Question 38 (`q:hopf`) on Evolution Algebras
 
-[![Lean 4](https://img.shields.io/badge/Lean%204-v4.36.0-blue)](https://lean-lang.org/) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE) [![unsolved-science PR #5009](https://img.shields.io/badge/unsolved--science-PR%20%235009-purple)](https://github.com/Okidoki9903/unsolved-science/pull/5009)
+[![Lean 4](https://img.shields.io/badge/Lean%204-v4.36.0-blue)](https://lean-lang.org/) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE) [![unsolved-science PR #5009](https://img.shields.io/badge/unsolved--science-PR%20%235009-purple)](https://github.com/Okidoki9903/unsolved-science/pull/5009) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25542737.svg)](https://doi.org/10.5281/zenodo.25542737)
 
 This directory contains a complete, machine-verified negative resolution of **both** parts of **Question 38 (`q:hopf`)** from:
 
@@ -42,3 +42,9 @@ We prove that **both** parts have a **negative** answer:
 lean EvolutionHopfQ38.lean
 python3 verify_all.py
 ```
+
+## Citation
+
+- **Version DOI (`v1.0.0`):** [10.5281/zenodo.25542737](https://doi.org/10.5281/zenodo.25542737)
+- **Concept DOI (all versions):** [10.5281/zenodo.25542736](https://doi.org/10.5281/zenodo.25542736)
+- **Zenodo Record:** https://zenodo.org/record/25542737

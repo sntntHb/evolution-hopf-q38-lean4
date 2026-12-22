@@ -1,0 +1,32 @@
+{
+  "title": "Formal Negative Resolution of Question 38 (arXiv:2610.22248): Tight p-Algebras, Hopf Algebras, and Commutative Representations of Evolution Algebras",
+  "description": "<p>This work resolves both parts of Question 38 (<em>Hopf algebras and representations</em>) from I. Kaygorodov, C. Martín González, and A. Viruel, <em>Evolution algebras: a survey of results and a list of open problems</em> (arXiv:2610.22248, 2026), motivated by dimension-2 results of Cabrera Casado et al. (arXiv:2407.15769). It asks whether, for perfect evolution algebras of arbitrary dimension, a faithful tight <em>p</em>-algebra is isomorphic to the Hopf algebra representing <strong>Aut</strong>(<em>A</em>), and whether Aut(<em>A</em>) = 1 is equivalent to having no faithful associative commutative representations.</p><p>Both parts are answered in the negative. For Part 1, over every field <em>K</em> and every <em>n</em> ≥ 3, the diagonal perfect algebra <em>K</em>^<em>n</em> (<em>e</em>ᵢ² = <em>e</em>ᵢ) with <em>p</em>(<em>a</em>, <em>b</em>) = <em>ab</em>* has faithful tight universal <em>p</em>-algebra (<em>K</em>^<em>n</em>, id) with exactly <em>n</em> homomorphisms to <em>K</em>, whereas any commutative algebra <em>H</em> representing <strong>Aut</strong>(<em>K</em>^<em>n</em>) has |Hom(<em>H</em>, <em>K</em>)| = <em>n</em>! &gt; <em>n</em> (the dimension-2 match arose solely from 2! = 2). For Part 2, both directions fail: in dimension 3 over every field <em>K</em>, <em>E</em>₃ (<em>e</em>₀² = <em>e</em>₀, <em>e</em>₁² = <em>e</em>₀ + <em>e</em>₁, <em>e</em>₂² = <em>e</em>₀ + <em>e</em>₂) has a nontrivial swap automorphism yet every associative commutative representation satisfies σ(<em>e</em>₀) = 0; conversely, <em>K</em>¹ (any field) and the 2-dimensional non-associative perfect ℚ-algebra <em>A</em>(2, 2) (<em>e</em>₀² = <em>e</em>₁, <em>e</em>₁² = 2<em>e</em>₀) have trivial automorphism group yet admit explicit faithful associative commutative representations.</p><p>All theorems are machine-checked in <code>EvolutionHopfQ38.lean</code> (3,136 lines), a standalone zero-import <code>Init</code>-only Lean 4 (v4.36.0) file using only standard axioms, paired with a stdlib-only Python verifier (<code>verify_all.py</code>). Repository: https://github.com/sntntHb/evolution-hopf-q38-lean4.</p>",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "evolution algebras",
+    "Hopf algebras",
+    "algebra representations",
+    "automorphism group schemes",
+    "non-associative algebras"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:2610.22248",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2407.15769",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ]
+}
